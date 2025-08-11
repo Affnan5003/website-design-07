@@ -1,0 +1,404 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allison&display=swap');
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+}
+
+:root {
+    --dark-blue: #0A1D3C;
+    --light-gray: #E5E5E5;
+    --white: #FFFFFF;
+    --light-peach: #F9E3B2;
+    --dark-gray: #3E3F43;
+    --light-black: #1D1D1D;
+}
+/* section 01 */
+.section {
+    width: 100%;
+    min-height: 100vh;
+
+}
+
+
+
+
+header {
+    width: 80%;
+    height: calc(100vh - 13vh);
+    display: flex;
+    align-items: center;
+    margin: auto;
+    justify-content: space-evenly;
+
+}
+
+.header-image {
+    width: 45rem;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.logo{
+    font-size: 3.3rem;
+    color: var(--dark-blue);
+    font-family: "Allison", cursive;
+}
+
+
+
+.head-heading{
+    font-size: 5rem;
+    position: relative;
+    
+}
+.head-heading::before{
+ content: "New";
+ position: absolute;
+ top: -65px;
+ color: var(--dark-blue);
+     font-family: "Allison", cursive;
+     
+}
+.Product-name{
+    font-size: 1.7rem;
+
+}
+.price{
+    font-size: 1.5rem;
+    color: var(--dark-blue);
+    font-weight: 600;
+    margin: 1rem 0;
+}
+.first-btn, .second-btn {
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    transition: transform  .5s ease-in-out;
+   
+
+}
+.first-btn {
+    background-color: var(--light-gray);
+}
+.second-btn {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    transform: scale(1.05);
+}
+
+.first-btn:hover, .section-tow-btn:hover, .section-four-btn:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.second-btn:hover {
+    transform: scale(1);
+    cursor: pointer;
+}
+.btn-container {
+    display: flex;
+margin-top: 2rem;
+}
+
+.navbar {
+    width: 100%;
+    padding: 1rem 2rem;
+}
+
+.navbar-nav {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.navbar-nav .nav-link {
+    color: var(--dark-gray);
+    font-size: 1.2rem;
+    position: relative;
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+    background: var(--dark-gray);
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    left: 0;
+    bottom: -5px;
+    transform: scaleX(0);
+    transition: transform .5s ease;
+    transform-origin: right;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+ /* section-02 */
+ .section-tow-container{
+    width: 100%;
+    height: 50vh;
+    background-color: var(--light-peach);
+    transform: skewY(-6deg);
+ }
+ .section-tow{
+    display: flex;
+    align-items: center;
+ }
+ .section-tow-image{
+    width: 28rem;
+ }
+ .section-tow-inner-container{
+    transform: skewY(6deg);
+    margin: auto;
+    
+ }
+ .section-tow-container, .section-tow-inner-container{
+display: flex;
+    justify-content: center;
+    align-items: center;
+
+ }
+ .section-tow-heading{
+    font-size: 4rem;
+    color: var(--dark-gray);
+ 
+ }
+    .section-tow-text{
+        font-size: 1rem;
+        color: var(--dark-gray);
+        max-width: 80%;
+    }
+    .section-tow-price{
+        font-size: 1.5rem;
+        color: var(--dark-gray);
+        font-weight: 600;
+    }
+    .section-tow-btn{
+        padding: 1rem 2rem;
+        border: none;
+        border-radius: 5px;
+        font-size: 1.2rem;
+        background-color: var(--dark-blue);
+        color: var(--white);
+     transition: transform  .5s ease-in-out;
+    }
+
+
+
+
+
+
+
+
+
+
+
+ .card {
+  background: var(--light-gray);
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease;
+   margin: 2rem;
+   fo
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-price {
+  font-size: 1.5rem;
+  color: var(--dark-blue);
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 1rem;
+  color: var(--dark-gray);
+  margin: 1rem 0;
+}
+
+.card-btn {
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  background-color: var(--dark-blue);
+  color: var(--white);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.card-btn:hover {
+  background-color: #07162f;
+}
+
+
+
+.section-four-container{
+    
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   background: linear-gradient(rgba(0, 0, 0, 0.322)), url(img/watch.jpg);
+    background-size: cover;
+    background-position: center;    
+    background-repeat: no-repeat;
+    position: absolute;
+    
+    background-attachment: fixed;
+    
+}
+
+
+.section-four{
+    display: flex;
+    align-items: center;
+}
+.section-four-offer{
+
+    font-size: 5rem;
+    color: var(--light-peach);
+    font-weight: 600;
+    margin-bottom: 1rem;
+     font-family: "Allison", cursive;
+     text-transform: uppercase;
+}
+.section-four-Collection{
+    font-size: 3rem;
+    color: var(--white);
+    font-weight: 600;
+    margin-bottom: 2rem;
+    
+
+}
+.section-four-btn{
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    background-color: var(--light-peach);
+    transition: transform  .5s ease-in-out;
+    
+}
+/* .section-four-Collection::before{
+content: "";
+background: rgba(0, 0, 0, 0.5);
+position: absolute;
+inset: 0;   
+z-index: 1;
+} */
+.section-four-container .content{
+    
+    z-index: 5;
+    
+}
+/* ------section -05_---------- */
+.grid-card-container{
+   
+    height: 80vh;
+    width: 60%;
+    margin: auto;
+    display: grid;
+    gap: 1.2rem;
+    grid-template-columns: repeat(3 , 1fr);
+    grid-template-rows: repeat(2 , 1fr);
+    grid-auto-rows: 15rem;
+    position: relative;
+}
+.grid-card{
+    background: var(--light-gray);
+    position: relative;
+    background-position: center;
+   background-size: cover;
+   background-repeat: no-repeat;
+   overflow: hidden;
+}
+.grid-card:nth-child(1){
+   grid-row: 1 / 4;
+   background-image: url("img/rado\ watch.jpg");
+
+}
+.grid-card:nth-child(2){
+   background-image: url("img/geneve\ watch.jpg");
+}
+.grid-card:nth-child(3){
+   grid-row: 1 / 3;
+   background-image: url("img/tissot\ watch.jpg");
+
+}
+.grid-card:nth-child(4){
+   grid-row: 3 / 4;
+background-image: url("img/cartier\ watch.jpg");
+}
+.grid-card:nth-child(5){
+   background-image: url("img/omega\ watch.jpg");
+}
+.grid-card:nth-child(6){
+   background-image: url("img/fitron\ watch.jpg");
+}
+.grid-card::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.544);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 1s ease;
+    
+}
+
+.grid-card:hover::before{
+    transform: scaleX(1);
+    transform-origin: left;
+   
+}
+.grid-card::after{
+    content: attr(collection);
+    position: absolute;
+    text-transform: uppercase;
+    background: var(--light-peach);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 1rem 1.7rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease-in-out;
+}
+
+.grid-card:hover::after{
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s 
+}
+  
+footer{
+    background: var(--light-black);
+    height: 20vh;
+    width: 100%;
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer-text{
+    color: white;
+    font-size: 1.5rem;
+}
